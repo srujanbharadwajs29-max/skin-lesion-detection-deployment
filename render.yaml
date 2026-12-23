@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: skin-lesion-inference
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: ARTIFACTS_DIR
+        value: /app/artifacts
+      - key: SQLALCHEMY_DATABASE_URL
+        value: sqlite:////tmp/skin-lesion-inference.sqlite

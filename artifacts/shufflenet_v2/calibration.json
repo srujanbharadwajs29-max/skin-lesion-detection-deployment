@@ -1,0 +1,12 @@
+{
+  "method": "Temperature Scaling (Validation NLL Minimization)",
+  "temperature": 1.137762,
+  "fitted_on_split": "val",
+  "validation_samples": 1602,
+  "nll_before": 0.580552,
+  "nll_after": 0.574679,
+  "ece_val_before": 0.036289,
+  "ece_val_after": 0.019012,
+  "model_version": "shufflenet_v2-ham10000-v1",
+  "calibrated_at": "2026-12-05T12:10:40.991119+00:00"
+}

@@ -1,0 +1,11 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.6
+sqlalchemy==2.0.38
+numpy==1.26.4
+Pillow==11.1.0
+opencv-python-headless==4.11.0.86
+scikit-learn==1.6.1
+scipy==1.15.2
+transformers==4.48.3

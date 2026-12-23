@@ -1,0 +1,23 @@
+{
+  "evaluated_split": "validation",
+  "samples": 1602,
+  "models": [
+    "efficientnet_b0",
+    "mobilenet_v2",
+    "mobilenet_v3_large"
+  ],
+  "results": {
+    "none": {
+      "accuracy": 0.846442,
+      "macro_f1": 0.772216
+    },
+    "hflip": {
+      "accuracy": 0.848939,
+      "macro_f1": 0.773099
+    },
+    "hflip_vflip": {
+      "accuracy": 0.85206,
+      "macro_f1": 0.780457
+    }
+  }
+}

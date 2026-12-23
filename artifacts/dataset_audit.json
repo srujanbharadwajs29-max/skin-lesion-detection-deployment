@@ -1,0 +1,78 @@
+{
+  "dataset_name": "HAM10000 (Human Against Machine with 10000 training images)",
+  "kaggle_slug": "kmader/skin-cancer-mnist-ham10000",
+  "license_reference": "CC BY-NC 4.0 (Tschandl et al., Scientific Data 2018)",
+  "audited_at": "2026-12-04T13:56:56.589223+00:00",
+  "random_seed": 42,
+  "split_strategy": "Lesion-wise StratifiedGroupKFold (zero lesion_id overlap)",
+  "lesion_leakage_verified_zero": true,
+  "total_metadata_rows": 10015,
+  "valid_images": 10015,
+  "unique_lesions": 7470,
+  "missing_images_count": 0,
+  "corrupted_images_count": 0,
+  "invalid_labels_count": 0,
+  "exact_duplicate_groups_count": 2,
+  "class_order": [
+    "nv",
+    "mel",
+    "bkl",
+    "bcc",
+    "akiec",
+    "vasc",
+    "df"
+  ],
+  "class_labels": {
+    "nv": "Melanocytic nevi",
+    "mel": "Melanoma",
+    "bkl": "Benign keratosis-like lesions",
+    "bcc": "Basal cell carcinoma",
+    "akiec": "Actinic keratoses / intraepithelial carcinoma",
+    "vasc": "Vascular lesions",
+    "df": "Dermatofibroma"
+  },
+  "class_distribution": {
+    "overall": {
+      "nv": 6705,
+      "mel": 1113,
+      "bkl": 1099,
+      "bcc": 514,
+      "akiec": 327,
+      "vasc": 142,
+      "df": 115
+    },
+    "train": {
+      "nv": 4291,
+      "mel": 713,
+      "bkl": 703,
+      "bcc": 329,
+      "akiec": 209,
+      "vasc": 91,
+      "df": 73
+    },
+    "val": {
+      "nv": 1073,
+      "mel": 178,
+      "bkl": 176,
+      "bcc": 82,
+      "akiec": 52,
+      "vasc": 22,
+      "df": 19
+    },
+    "test": {
+      "nv": 1341,
+      "mel": 222,
+      "bkl": 220,
+      "bcc": 103,
+      "akiec": 66,
+      "vasc": 29,
+      "df": 23
+    }
+  },
+  "split_counts": {
+    "train": 6409,
+    "val": 1602,
+    "test": 2004
+  },
+  "splits_file": "splits.csv"
+}

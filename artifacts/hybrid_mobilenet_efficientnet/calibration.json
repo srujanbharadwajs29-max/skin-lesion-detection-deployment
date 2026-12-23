@@ -1,0 +1,12 @@
+{
+  "method": "Temperature Scaling (Validation NLL Minimization)",
+  "temperature": 2.62359,
+  "fitted_on_split": "val",
+  "validation_samples": 1602,
+  "nll_before": 0.739082,
+  "nll_after": 0.471565,
+  "ece_val_before": 0.099253,
+  "ece_val_after": 0.028879,
+  "model_version": "mobilenet_efficientnet_feature_fusion",
+  "calibrated_at": "2026-12-05T13:58:15.272620+00:00"
+}

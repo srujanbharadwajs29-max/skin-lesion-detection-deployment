@@ -1,0 +1,349 @@
+{
+  "model_name": "EfficientNetB0 + MobileNetV2 Soft Voting",
+  "evaluated_at": "2026-12-04T19:55:40.231496+00:00",
+  "evaluated_split": "test",
+  "test_samples": 2004,
+  "class_order": [
+    "nv",
+    "mel",
+    "bkl",
+    "bcc",
+    "akiec",
+    "vasc",
+    "df"
+  ],
+  "ensemble_method": "Average of individually temperature-calibrated class probabilities",
+  "calibration_temperatures": {
+    "efficientnet_b0": 1.65628,
+    "mobilenet_v2": 1.373044
+  },
+  "overall": {
+    "accuracy": 0.844311,
+    "macro_precision": 0.726619,
+    "macro_recall": 0.75548,
+    "macro_f1": 0.736543,
+    "weighted_precision": 0.848792,
+    "weighted_recall": 0.844311,
+    "weighted_f1": 0.845863,
+    "macro_roc_auc": 0.970894
+  },
+  "per_class": [
+    {
+      "code": "nv",
+      "label": "Melanocytic nevi",
+      "precision": 0.935115,
+      "recall": 0.913497,
+      "f1_score": 0.92418,
+      "roc_auc": 0.962342,
+      "support": 1341
+    },
+    {
+      "code": "mel",
+      "label": "Melanoma",
+      "precision": 0.587444,
+      "recall": 0.59009,
+      "f1_score": 0.588764,
+      "roc_auc": 0.919521,
+      "support": 222
+    },
+    {
+      "code": "bkl",
+      "label": "Benign keratosis-like lesions",
+      "precision": 0.725225,
+      "recall": 0.731818,
+      "f1_score": 0.728507,
+      "roc_auc": 0.95317,
+      "support": 220
+    },
+    {
+      "code": "bcc",
+      "label": "Basal cell carcinoma",
+      "precision": 0.754386,
+      "recall": 0.834951,
+      "f1_score": 0.792627,
+      "roc_auc": 0.99118,
+      "support": 103
+    },
+    {
+      "code": "akiec",
+      "label": "Actinic keratoses / intraepithelial carcinoma",
+      "precision": 0.64557,
+      "recall": 0.772727,
+      "f1_score": 0.703448,
+      "roc_auc": 0.986209,
+      "support": 66
+    },
+    {
+      "code": "vasc",
+      "label": "Vascular lesions",
+      "precision": 0.605263,
+      "recall": 0.793103,
+      "f1_score": 0.686567,
+      "roc_auc": 0.991165,
+      "support": 29
+    },
+    {
+      "code": "df",
+      "label": "Dermatofibroma",
+      "precision": 0.833333,
+      "recall": 0.652174,
+      "f1_score": 0.731707,
+      "roc_auc": 0.992669,
+      "support": 23
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1225,
+      66,
+      31,
+      8,
+      1,
+      9,
+      1
+    ],
+    [
+      55,
+      131,
+      19,
+      5,
+      10,
+      2,
+      0
+    ],
+    [
+      20,
+      19,
+      161,
+      6,
+      12,
+      2,
+      0
+    ],
+    [
+      5,
+      3,
+      2,
+      86,
+      4,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      6,
+      6,
+      51,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      2,
+      1,
+      0,
+      23,
+      0
+    ],
+    [
+      2,
+      2,
+      1,
+      2,
+      1,
+      0,
+      15
+    ]
+  ],
+  "calibration": {
+    "ece_before": 0.026711,
+    "ece_after": 0.037393,
+    "ece_reduction": -0.010681,
+    "reliability_before": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 0,
+        "mean_confidence": 0.05,
+        "observed_accuracy": 0.0,
+        "calibration_gap": 0.0
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 0,
+        "mean_confidence": 0.15,
+        "observed_accuracy": 0.0,
+        "calibration_gap": 0.0
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "count": 1,
+        "mean_confidence": 0.299777,
+        "observed_accuracy": 1.0,
+        "calibration_gap": 0.700223
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "count": 19,
+        "mean_confidence": 0.37461,
+        "observed_accuracy": 0.368421,
+        "calibration_gap": 0.006189
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "count": 89,
+        "mean_confidence": 0.46102,
+        "observed_accuracy": 0.359551,
+        "calibration_gap": 0.101469
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "count": 174,
+        "mean_confidence": 0.544903,
+        "observed_accuracy": 0.54023,
+        "calibration_gap": 0.004673
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "count": 135,
+        "mean_confidence": 0.646343,
+        "observed_accuracy": 0.681481,
+        "calibration_gap": 0.035138
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "count": 176,
+        "mean_confidence": 0.753307,
+        "observed_accuracy": 0.75,
+        "calibration_gap": 0.003307
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "count": 193,
+        "mean_confidence": 0.854339,
+        "observed_accuracy": 0.787565,
+        "calibration_gap": 0.066775
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "count": 1217,
+        "mean_confidence": 0.984104,
+        "observed_accuracy": 0.963846,
+        "calibration_gap": 0.020258
+      }
+    ],
+    "reliability_after": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "count": 0,
+        "mean_confidence": 0.05,
+        "observed_accuracy": 0.0,
+        "calibration_gap": 0.0
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "count": 0,
+        "mean_confidence": 0.15,
+        "observed_accuracy": 0.0,
+        "calibration_gap": 0.0
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "count": 3,
+        "mean_confidence": 0.286431,
+        "observed_accuracy": 0.666667,
+        "calibration_gap": 0.380235
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "count": 50,
+        "mean_confidence": 0.363951,
+        "observed_accuracy": 0.28,
+        "calibration_gap": 0.083951
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "count": 138,
+        "mean_confidence": 0.456281,
+        "observed_accuracy": 0.514493,
+        "calibration_gap": 0.058211
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "count": 206,
+        "mean_confidence": 0.54971,
+        "observed_accuracy": 0.645631,
+        "calibration_gap": 0.095921
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "count": 188,
+        "mean_confidence": 0.651684,
+        "observed_accuracy": 0.734043,
+        "calibration_gap": 0.082358
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "count": 216,
+        "mean_confidence": 0.750716,
+        "observed_accuracy": 0.800926,
+        "calibration_gap": 0.05021
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "count": 226,
+        "mean_confidence": 0.854176,
+        "observed_accuracy": 0.889381,
+        "calibration_gap": 0.035204
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "count": 977,
+        "mean_confidence": 0.974904,
+        "observed_accuracy": 0.9826,
+        "calibration_gap": 0.007696
+      }
+    ]
+  }
+}

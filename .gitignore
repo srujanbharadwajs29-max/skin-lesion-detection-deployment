@@ -1,0 +1,39 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+archive*/
+HAM10000/
+data/
+
+# Model weights and generated artifacts
+*.pt
+*.pth
+*.h5
+*.keras
+# Keep the supplied trained inference artifacts in the deployment repository.
+# Dataset split exports and large local datasets remain excluded.
+!artifacts/
+!artifacts/**/
+!artifacts/**/*.pt
+!artifacts/**/*.json
+!artifacts/*.pt
+!artifacts/*.json
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# IDE
+.vscode/

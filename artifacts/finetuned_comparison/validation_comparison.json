@@ -1,0 +1,13 @@
+{
+  "evaluated_split": "validation",
+  "samples": 1602,
+  "original_ensemble": {
+    "accuracy": 0.846442,
+    "macro_f1": 0.772216
+  },
+  "finetuned_ensemble": {
+    "accuracy": 0.843321,
+    "macro_f1": 0.765908
+  },
+  "finetuned_temperature": 2.212609
+}

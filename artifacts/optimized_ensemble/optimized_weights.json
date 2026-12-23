@@ -1,0 +1,11 @@
+{
+  "model_weights": {
+    "efficientnet_b0": 0.24,
+    "mobilenet_v2": 0.48,
+    "mobilenet_v3_large": 0.28
+  },
+  "optimization_metric": "validation_macro_f1",
+  "validation_macro_f1": 0.7800567142356684,
+  "validation_accuracy": 0.8514357053682896,
+  "evaluated_at": "2026-12-05T12:25:37.140151+00:00"
+}

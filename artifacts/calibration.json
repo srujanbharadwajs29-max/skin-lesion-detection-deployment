@@ -1,0 +1,12 @@
+{
+  "method": "Temperature Scaling (Validation NLL Minimization)",
+  "temperature": 1.65628,
+  "fitted_on_split": "val",
+  "validation_samples": 1602,
+  "nll_before": 0.575396,
+  "nll_after": 0.501887,
+  "ece_val_before": 0.086006,
+  "ece_val_after": 0.016144,
+  "model_version": "efficientnet_b0-ham10000-v1",
+  "calibrated_at": "2026-12-04T16:53:46.749236+00:00"
+}
